@@ -1011,4 +1011,8 @@ npm install -g @angular/cli@17
 
 *Built with Spring Boot 3.2.5 · Angular 17 · Spring Cloud 2023.0.1*
 
+By: Team Pandas
+--- Srikaviya  -  Sharmila  -  Sneha  -  Sohaib  -  Logesh  -  Mayank  -  Pawan
+Cognizant Technology Solution (PAT Batch 2026 Jan-May)
+
 </div>
